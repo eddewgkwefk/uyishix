@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1340px;
+    height: auto;
+    margin: auto;
+}
+.v{
+    margin-top: 102px
+}
+.fera{
+    margin-top: ;
+    padding: 7px;
+    background-color:#282829;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 730px;
+    text-decoration: none;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.book{
+    display: flex;
+    gap: 20px;
+}
+.text1{
+    width: 743px;
+height: 186px;
+font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 88px;
+line-height: 93px;
+letter-spacing: 0%;
+text-align: center;
+justify-content: center ;
+}
+.soz1{
+    margin-top: 114px;
+    justify-self: center;
+    
+}
+.d{
+width: 393px;
+height: 396px;
+}
+.m{
+    margin-top: 114px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.img{
+    width: 393px;
+height: 230px;
+border-radius: 20px;
+
+}
+h2{
+    font-family: Inter;
+font-weight: 600;
+font-style: Semi Bold;
+font-size: 28px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+margin-top: 30px;
+}
+p{width: 393px;
+height: 92px;
+opacity: 0.6;
+margin-top: 10px;
+font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 23px;
+letter-spacing: 0%;
+text-align: center;
+
+}
